@@ -1,0 +1,31 @@
+p {
+   color: darkgrey;
+   font-size: 18px;
+}
+h1 {
+    color: chartreuse;
+    text-align: center;
+}
+.favorite {
+    font-weight: bold;
+    background-color: aquamarine;
+}
+#top {
+    background-color:darkcyan;
+    color: antiquewhite;
+    padding: 20px;;
+}
+nav a {
+    color: brown;
+    font-size: large;
+    text-align: center;
+}
+ h2,p,span {
+    color: green;
+}
+a:hover{
+    color: violet;
+}
+a:visited {
+    color:coral;
+}
